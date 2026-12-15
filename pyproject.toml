@@ -1,0 +1,4 @@
+[project]
+name = "ripar"
+version = "0.1.0"
+description = "ripar: compact http utility for cookie flag (python)"
